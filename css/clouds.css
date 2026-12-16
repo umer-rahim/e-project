@@ -1,0 +1,123 @@
+.sky{
+    position:absolute;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    container-type:size
+}
+.sky-box{
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    width:max(100cqw,calc(100cqh * var(--iw) / var(--ih)));
+    height:max(100cqh,calc(100cqw * var(--ih) / var(--iw)))
+}
+.sky-box i{
+    position:absolute;
+    left:0;
+    bottom:0;
+    background-repeat:repeat-x;
+    background-position:left bottom;
+    background-size:auto 100%;
+    will-change:transform
+}
+.sky-frame{
+    position:absolute;
+    inset:0;
+    background-repeat:no-repeat;
+    background-position:center center;
+    background-size:cover
+}
+.sky-home{
+    --iw:2000;
+    --ih:857
+}
+.sky-home.back{
+    z-index:1
+}
+.sky-home.back i{
+    height:39.3%;
+    width:212.1%;
+    background-image:url("../aimages/sky-home-plate.webp");
+    animation:skyHome 220s linear infinite
+}
+.sky-home.back .sky-frame{
+    background-image:url("../aimages/sky-home-frame.webp")
+}
+.sky-home.front{
+    z-index:3;
+    opacity:.45
+}
+.sky-home.front i{
+    height:39.3%;
+    width:212.1%;
+    background-image:url("../aimages/sky-home-front.webp");
+    animation:skyHome 120s linear infinite;
+    animation-delay:-40s
+}
+.sky-contact{
+    --iw:1600;
+    --ih:1067;
+    z-index:1
+}
+.sky-contact i{
+    height:100%;
+    width:231.25%;
+    opacity:.88;
+    background-image:url("../aimages/sky-contact-plate.webp");
+    animation:skyContact 60s linear infinite
+}
+.sky-contact .sky-frame{
+    background-image:url("../aimages/sky-contact-frame.webp")
+}
+@keyframes skyHome{
+    from{transform:translate3d(-52.83%,0,0)}
+    to{transform:translate3d(0,0,0)}
+}
+@keyframes skyContact{
+    from{transform:translate3d(-56.76%,0,0)}
+    to{transform:translate3d(0,0,0)}
+}
+@media(prefers-reduced-motion:reduce){
+    .sky-box i{
+        animation:none
+    }
+}
+.sky-contact i:nth-child(2){
+    background-image:url("../aimages/sky-contact-plate2.webp");
+    opacity:.7;
+    animation:skyContact 95s linear infinite;
+    animation-delay:-30s
+}
+.sky-contact i:nth-child(3){
+    background-image:url("../aimages/sky-contact-plate3.webp");
+    opacity:.6;
+    animation:skyContact 38s linear infinite;
+    animation-delay:-12s
+}
+.sky-contact-front{
+    --iw:1600;
+    --ih:1067;
+    z-index:3;
+    opacity:.3;
+    -webkit-mask-image:linear-gradient(to bottom,transparent 8%,#000 55%);
+    mask-image:linear-gradient(to bottom,transparent 8%,#000 55%)
+}
+.sky-contact-front i{
+    height:100%;
+    width:231.25%;
+    background-image:url("../aimages/sky-contact-plate3.webp");
+    animation:skyContact 52s linear infinite;
+    animation-delay:-20s
+}
+.sky-contact-front i:nth-child(2){
+    background-image:url("../aimages/sky-contact-plate2.webp");
+    opacity:.7;
+    animation-duration:84s;
+    animation-delay:-45s
+}
+
+.sky{
+    filter:sepia(.5) saturate(1.35) hue-rotate(-22deg) brightness(.8) contrast(1.08)
+}

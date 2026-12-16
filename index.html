@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alpine Ascents |</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;700&family=Roboto:wght@400;500;700&family=Open+Sans:wght@400;500;700&family=Lora:wght@500;600;700&family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&f[]=general-sans@400,500,600,700&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/clouds.css" rel="stylesheet">
+  <link href="css/effects.css" rel="stylesheet">
+</head>
+
+<body tabindex="0">
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <img class="logo" src="aimages/logo.png" alt="Alpine Ascents logo">
+        <span class="brand-text"><span class="brand-name">Alpine Ascents</span></span>
+      </a>
+      <span class="visitor-badge" title="Local demo counter"><i class="fa-regular fa-eye"></i> <b id="visitCount">0</b>
+        visits</span>
+      <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks"
+        aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation"><span
+          class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#history">History</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#updates">Latest Updates</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="home" class="hero d-flex align-items-end">
+    <div class="sky sky-home back" aria-hidden="true">
+      <div class="sky-box"><i></i></div>
+      <div class="sky-frame"></div>
+    </div>
+    <div class="sky sky-home front" aria-hidden="true">
+      <div class="sky-box"><i></i></div>
+    </div>
+    <div class="container hero-content">
+      <p class="eyebrow rise">An expedition begins with knowledge</p>
+      <h1 class="rise d1">Beyond the familiar, <em>toward the wild</em></h1>
+      <p class="lead rise d2">Explore the world of mountain climbing, from historic summits to the skills, people and
+        places that make every expedition unforgettable.</p>
+      <div class="d-flex gap-3 flex-wrap rise d3">
+        <a href="#about" class="btn btn-sunset btn-lg">Explore Mountaineering</a>
+        <a href="#history" class="btn btn-ghost btn-lg">Discover Expeditions</a>
+      </div>
+    </div>
+
+  </header>
+
+  <section id="about" class="on-light">
+    <div class="container">
+      <div class="about-head">
+        <p class="kicker">About</p>
+        <h2>Mountaineering, explained</h2>
+      </div>
+      <nav class="subnav" aria-label="About topics">
+        <a href="#overview">Overview</a><a href="#types">Types</a><a href="#techniques">Techniques</a><a
+          href="#sheltering">Camps</a><a href="#hazards">Hazards</a><a href="#organizations">Organizations</a><a
+          href="#guidelines">Guidelines</a>
+      </nav>
+    </div>
+
+    <div id="overview" class="block">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6">
+            <h3 class="h2">Overview</h3>
+            <div class="feature-strip">
+              <figure class="fs-img"><img src="aimages/overview-climbers.jfif" alt="Climbers on a snowy ridge"
+                  loading="lazy"></figure>
+              <div class="fs-body">
+                <p class="fs-kicker">Quick facts</p>
+                <ul class="fs-facts">
+                  <li>Mountaineering is the sport of reaching high points in mountain regions, mainly for the pleasure
+                    of the climb.</li>
+                  <li>Mountaineers follow many different techniques and philosophies, since there are no single formal
+                    rules.</li>
+                  <li>Without training, mountaineering is a dangerous pastime.</li>
+                </ul>
+              </div>
+            </div>
+            <p>Mountaineering is the sport and craft of walking, hiking and climbing up mountains. It joins trekking,
+              rock and ice climbing, route finding and camping, often in cold, thin air far from help.</p>
+            <p>People climb for many reasons: the challenge, the views, teamwork, self-discovery and a wish to
+              understand wild places. Each climb asks for four things at once.</p>
+            <ul class="facts">
+              <li><b>Physical</b>Endurance, strength and the ability to recover day after day.</li>
+              <li><b>Technical</b>Rope work, anchors and movement on rock, snow and ice.</li>
+              <li><b>Mental</b>Calm decisions under fatigue, fear and bad weather.</li>
+              <li><b>Team</b>Preparation, experience, teamwork and safety come first.</li>
+            </ul>
+          </div>
+          <div class="col-lg-6"><img id="aboutImg" class="photo-tall" src="aimages/overview.jfif"
+              alt="Everest north face seen from the approach to base camp" loading="lazy"></div>
+        </div>
+        <div class="stats">
+          <div><span class="count-up" data-target="8848.86" data-decimals="2" data-suffix=" m">0</span>Height of Everest
+            (2020 survey)</div>
+          <div><span class="count-up" data-target="14" data-decimals="0">0</span>Peaks above 8,000 m</div>
+          <div><span class="count-up" data-target="1786" data-decimals="0">0</span>First ascent of Mont Blanc</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="types" class="block tint">
+      <div class="container">
+        <h3 class="h2">Types and Styles</h3>
+        <p class="lede">Scroll to explore each discipline: how hard it is, what it asks of you and what you carry.</p>
+        <div class="type-grid" id="typeStage"></div>
+        <template id="typeImagePaths">
+          <img src="aimages/rock.jpg" alt="Climber on a rock face">
+          <img src="aimages/ice-climbing.jpg" alt="Ice climber on a frozen rock wall">
+          <img src="aimages/snowy-peak.jfif" alt="Climber on a steep alpine rock face with snow">
+          <img src="aimages/expedition.webp" alt="Expedition tents on a glacier">
+          <img src="aimages/high.jpg" alt="high altitude">
+          <img src="aimages/sports.jpg" alt="sport climbing">
+          <img src="aimages/Hood-Sunrise1474.jpg" alt="Climber on a rock wall">
+          <img src="aimages/contact.jpg" alt="Climber on a snowy ridge above the clouds">
+          <img src="aimages/Ski%20Mountaineering.jpg" alt="Skier on a snowy slope">
+          <img src="aimages/Mixed%20Climbing.jpg" alt="Climber on mixed rock and ice">
+        </template>
+
+      </div>
+    </div>
+
+    <div id="techniques" class="block navy-grad on-dark">
+      <div class="container">
+        <h3 class="h2">Techniques and Equipment</h3>
+        <div class="feature-strip fs-dark">
+          <figure class="fs-img"><img src="aimages/rock-climbing-gear.webp"
+              alt="Climbing rope, helmets, harness, shoes and carabiners laid out" loading="lazy"></figure>
+          <div class="fs-body">
+            <p class="fs-kicker">Core equipment</p>
+            <ul class="fs-facts">
+              <li>Harness, rope and belay device for safety on steep ground.</li>
+              <li>Ice axe and crampons for snow and ice.</li>
+              <li>Helmet, layered clothing and a headlamp for every trip.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="lede">For education only. Learn these skills from qualified instructors, not from a website.</p>
+        <ol id="techList" class="numbered"></ol>
+      </div>
+    </div>
+
+    <div id="sheltering" class="block photo-band on-dark" style="--band: url('aimages/home.jpg')">
+      <div class="container">
+        <h3 class="h2">Sheltering and Camps</h3>
+        <div id="shelterList" class="row g-4 mt-2"></div>
+      </div>
+    </div>
+
+    <div id="hazards" class="block charcoal on-dark">
+      <div class="container">
+        <h3 class="h2">Hazards and Safety</h3>
+        <div class="feature-strip fs-dark">
+          <figure class="fs-img"><img src="aimages/ice.jpg" alt="Icy mountain hazard" loading="lazy"></figure>
+          <div class="fs-body">
+            <p class="fs-kicker">Main dangers</p>
+            <ul class="fs-facts">
+              <li>Avalanches and crevasses on snow and glaciers.</li>
+              <li>Altitude sickness at high camps.</li>
+              <li>Sudden weather changes that can end a climb quickly.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="lede">Mountaineering is never risk-free. Turning back is a skill, not a failure.</p>
+        <div class="accordion accordion-flush dark-acc" id="hazardAcc"></div>
+        <div class="hazard-poster-wrap">
+          <figure class="hazard-poster">
+            <img src="aimages/avalanche-risk-featured.webp"
+              alt="Avalanche risk map: slopes between 30 and 45 degrees are most prone to avalanches" loading="lazy">
+            <figcaption>Avalanche risk poster: prepare, react and survive. Based on the European Avalanche Danger Scale
+              (EAWS). Source: Lawine Steiermark, lawine-steiermark.at</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <div id="organizations" class="block history-video-bg">
+      <video class="bg-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+        <source src="aimages/organizations-bg.mp4" type="video/mp4">
+      </video>
+      <div class="container">
+        <h3 class="h2">Organizations, Clubs and Map</h3>
+        <p class="lede">Select an organization to find it on the terrain map. Markers show approximate city locations.
+        </p>
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <ul id="orgList" class="org-list"></ul>
+          </div>
+          <div class="col-lg-7">
+            <div id="map" aria-label="Terrain map of mountaineering organizations"></div>
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-2">
+              <p id="mapMsg" class="small mb-0" role="status">Your own position, if you share it, appears in blue.</p>
+              <button id="locateBtn" class="btn btn-sunset btn-sm"><i class="fa-solid fa-location-crosshairs"></i> Show
+                my location</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="guidelines" class="block navy-grad on-dark">
+      <div class="container">
+        <h3 class="h2">General Guidelines</h3>
+        <div class="feature-strip fs-dark">
+          <figure class="fs-img"><img src="aimages/expedition-camp.webp" alt="Expedition tents on a glacier"
+              loading="lazy"></figure>
+          <div class="fs-body">
+            <p class="fs-kicker">Before you climb</p>
+            <ul class="fs-facts">
+              <li>Train physically and learn the basic skills first.</li>
+              <li>Check the weather and route before you leave.</li>
+              <li>Always climb with a qualified guide if you are new.</li>
+            </ul>
+          </div>
+        </div>
+        <ol id="guideList" class="numbered sunset-num"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="history" class="on-light">
+    <div class="container">
+      <div class="about-head">
+        <p class="kicker">History</p>
+        <h2>From the first summits to modern expeditions</h2>
+      </div>
+      <nav class="subnav" aria-label="History topics"><a href="#milestones">Milestones</a><a
+          href="#records">Records</a><a href="#stories">Success stories</a></nav>
+    </div>
+    <div id="milestones" class="block history-video-bg"><video class="bg-video" autoplay muted loop playsinline
+        preload="metadata" aria-hidden="true">
+        <source src="aimages/history-bg.mp4" type="video/mp4">
+      </video>
+      <div class="container">
+        <h3 class="h2">History and Milestones</h3>
+        <div id="timeline" class="timeline"></div>
+        <template id="historyImagePaths">
+          <img src="aimages/1786.jfif" alt="Mont Blanc massif">
+          <img src="aimages/aman.jfif" alt="Aman Ashraf">
+          <img src="aimages/1865.jpg" alt="The Matterhorn">
+          <img src="aimages/1950.jpg" alt="Annapurna massif">
+          <img src="aimages/1953.jpg" alt="Tenzing Norgay">
+          <img src="aimages/1978.jpg" alt="Mount Everest summit pyramid">
+          <img src="aimages/equipments.jfif" alt="Modern climbing equipment">
+        </template>
+      </div>
+    </div>
+    <div id="records" class="block charcoal on-dark">
+      <div class="container">
+        <h3 class="h2">Records and Achievements</h3>
+        <div class="feature-strip fs-dark">
+          <figure class="fs-img"><img src="aimages/k2-2026.jfif" alt="K2 mountain, 2026 season" loading="lazy"></figure>
+          <div class="fs-body">
+            <p class="fs-kicker">Did you know?</p>
+            <ul class="fs-facts">
+              <li>Mount Everest, at 8,849 m, is the highest mountain above sea level.</li>
+              <li>K2 is widely regarded as one of the most difficult peaks to climb.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="lede">Historical firsts. Current records such as most summits change often, so check an official
+          source for them.</p>
+        <div class="table-responsive">
+          <table class="table records-table align-middle">
+            <thead>
+              <tr>
+                <th>Achievement</th>
+                <th>Climber / Expedition</th>
+                <th>Mountain</th>
+                <th>Date</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody id="recordRows"></tbody>
+          </table>
+        </div>
+        <div class="rec-photos">
+          <figure><img src="aimages/kami-rita-sherpa.jpg" alt="Kami Rita Sherpa on Everest" loading="lazy">
+            <figcaption>Kami Rita Sherpa, 32 Everest summits</figcaption>
+          </figure>
+          <figure><img src="aimages/lhakpa-sherpa.webp" alt="Lhakpa Sherpa on Everest" loading="lazy">
+            <figcaption>Lhakpa Sherpa, 11 Everest summits</figcaption>
+          </figure>
+          <figure><img src="aimages/everest-2026-season.jpeg" alt="Everest 2026 spring season" loading="lazy">
+            <figcaption>Everest, 2026 spring season</figcaption>
+          </figure>
+          <figure><img src="aimages/sim-phei-sunn.jpg" alt="Sim Phei Sunn on Gasherbrum II" loading="lazy">
+            <figcaption>Sim Phei Sunn, Gasherbrum II</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <div id="stories" class="block">
+      <div class="container">
+        <h3 class="h2">Expedition Success Stories</h3>
+        <p class="lede">All stories are real historical expeditions.</p>
+        <div id="storyList"></div>
+        <template id="storyImagePaths">
+          <img src="aimages/his1953.jfif" alt="Mount Everest summit">
+          <img src="aimages/his1954.jfif" alt="K2 in the Karakoram">
+          <img src="aimages/his1950.jfif" alt="Annapurna massif">
+          <img src="aimages/2021.jfif" alt="K2 mountain">
+          <img src="aimages/Nanda%20Devi%20Expedition%201936.jpg" alt="Nanda Devi expedition team, 1936">
+          <img src="aimages/Reinhold%20Messner%20and%20Peter%20Habeler%20Everest%201978.jpg"
+            alt="Reinhold Messner and Peter Habeler">
+          <img src="aimages/junko-tabei-at-everest-summit-may-16-1975_h.jpeg" alt="Junko Tabei at the Everest summit">
+        </template>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="navy-grad on-dark">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end mb-4">
+        <div>
+          <p class="kicker">Gallery</p>
+          <h2>Breathtaking Picturesque Mountains</h2>
+        </div>
+        <div class="strip-btns"><button id="stripPrev" aria-label="Scroll gallery left"><i
+              class="fa-solid fa-chevron-left"></i></button><button id="stripNext" aria-label="Scroll gallery right"><i
+              class="fa-solid fa-chevron-right"></i></button></div>
+      </div>
+    </div>
+    <div id="galleryStrip" class="strip" tabindex="0"></div>
+    <template id="galleryImagePaths">
+      <img src="aimages/fuji.jpg" alt="Everest north face and approach valley">
+      <img src="aimages/K2.jpg" alt="The Matterhorn above the Alps">
+      <img src="aimages/rainbow.avif" alt="Snowy Mont Blanc massif">
+      <img src="aimages/matterhorn.jfif" alt="Climber on a frozen waterfall">
+      <img src="aimages/sukakpak.jpg" alt="Tents at an expedition camp">
+      <img src="aimages/montblanc.jpg" alt="Mountaineering equipment laid out">
+      <img src="aimages/mounteverest.jpg" alt="Summit pyramid of Mount Everest">
+      <img src="aimages/ama-dablam.jpg" alt="Ama Dablam with fixed ropes">
+      <img src="aimages/annapurna-i.jpg" alt="Annapurna I expedition">
+      <img src="aimages/nanga-parbat.jpg" alt="Nanga Parbat">
+      <img src="aimages/broad-peak.jpg" alt="Broad Peak in the Karakoram">
+      <img src="aimages/eiger-north-face.jpg" alt="The Eiger north face">
+      <img src="aimages/cerro-torre.jpg" alt="Cerro Torre">
+      <img src="aimages/denali.jpg" alt="Denali">
+    </template>
+
+    <div class="container mt-5 videos-premium" id="videosSection">
+      <h3 class="h4">Videos</h3>
+      <p class="small soft">These links open YouTube searches in a new tab. No video is copied or embedded without
+        permission.</p>
+      <ul id="videoList" class="video-list"></ul>
+    </div>
+  </section>
+
+  <section id="updates" class="on-light">
+    <div class="container">
+      <div class="about-head">
+        <p class="kicker">Latest Updates</p>
+        <h2>Equipment, safety and sustainability</h2>
+        <p class="lede">General-information entries with source links, not breaking news. Live news needs an external
+          API or manual updates.</p>
+      </div>
+      <ol id="newsList" class="news-list"></ol>
+    </div>
+  </section>
+
+  <section id="reviews" class="block reviews-sec">
+    <div class="container">
+      <p class="kicker text-center">Reviews</p>
+      <h3 class="h2 text-center">What climbers say</h3>
+      <div class="row g-4 mt-2">
+        <div class="col-md-4">
+          <figure class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i></div>
+            <blockquote>"The safety section helped me understand what to carry before my first trip."</blockquote>
+            <figcaption><strong>Ahmed</strong><span>Beginner climber · sample review</span></figcaption>
+          </figure>
+        </div>
+        <div class="col-md-4">
+          <figure class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i></div>
+            <blockquote>"Clear route information and the history section made the mountains feel real."</blockquote>
+            <figcaption><strong>Rafay</strong><span>Trekking enthusiast · sample review</span></figcaption>
+          </figure>
+        </div>
+        <div class="col-md-4">
+          <figure class="review-card">
+            <div class="stars" aria-label="4 out of 5 stars"><i class="fa-solid fa-star"></i><i
+                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                class="fa-regular fa-star"></i></div>
+            <blockquote>"Simple to browse on my phone, and the contact form was quick to fill in."</blockquote>
+            <figcaption><strong>Umair</strong><span>Mountain photographer · sample review</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="contact">
+    <div class="sky sky-contact" aria-hidden="true">
+      <div class="sky-box"><i></i><i></i><i></i></div>
+      <div class="sky-frame"></div>
+    </div>
+    <div class="sky sky-contact-front" aria-hidden="true">
+      <div class="sky-box"><i></i><i></i></div>
+    </div>
+
+    <div class="container">
+      <div class="contact-head text-center">
+        <p class="kicker">Contact</p>
+        <h2>Planning your first mountain?</h2>
+        <p class="lead">Tell us what you want to climb and where you are in your journey. We will help you take the
+          first step.</p>
+        <p class="contact-note">Whether you are new to climbing or planning a bigger expedition, share your goals and we
+          will point you in the right direction.</p>
+        <div class="contact-chips">
+          <span><i class="fa-solid fa-person-hiking"></i> Beginner to advanced</span>
+          <span><i class="fa-solid fa-compass"></i> Route planning</span>
+          <span><i class="fa-solid fa-shield-halved"></i> Safety first</span>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-10 col-xl-9">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="mb-3"><label for="fName" class="form-label">Full name</label><input id="fName"
+                class="form-control" autocomplete="name">
+              <div class="invalid-feedback">Enter your full name.</div>
+            </div>
+            <div class="mb-3"><label for="fEmail" class="form-label">Email address</label><input id="fEmail"
+                type="email" class="form-control" autocomplete="email">
+              <div class="invalid-feedback">Enter a valid email address.</div>
+            </div>
+            <div class="mb-3"><label for="fCountry" class="form-label">Country</label><input id="fCountry"
+                class="form-control" autocomplete="country-name">
+              <div class="invalid-feedback">Enter your country.</div>
+            </div>
+            <div class="row g-3 mb-3 cf-pair">
+              <div class="col-sm-6"><label for="fInterest" class="form-label">Area of interest</label><select
+                  id="fInterest" class="form-select">
+                  <option value="">Choose...</option>
+                  <option>Rock climbing</option>
+                  <option>Ice climbing</option>
+                  <option>Alpine climbing</option>
+                  <option>Expedition mountaineering</option>
+                  <option>High-altitude mountaineering</option>
+                  <option>Equipment and safety</option>
+                </select>
+                <div class="invalid-feedback">Choose an interest.</div>
+              </div>
+              <div class="col-sm-6"><label for="fLevel" class="form-label">Experience level</label><select id="fLevel"
+                  class="form-select">
+                  <option value="">Choose...</option>
+                  <option>Beginner</option>
+                  <option>Intermediate</option>
+                  <option>Advanced</option>
+                  <option>Professional guide</option>
+                </select>
+                <div class="invalid-feedback">Choose a level.</div>
+              </div>
+            </div>
+            <div class="mb-3"><label for="fMsg" class="form-label">Message</label><textarea id="fMsg" rows="4"
+                class="form-control"></textarea>
+              <div class="invalid-feedback">Write at least 10 characters.</div>
+            </div>
+            <button type="submit" class="btn btn-sunset w-100">Send message</button>
+            <div id="formMsg" class="mt-3 small" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="brand-name mb-2">Alpine Ascents</p>
+          <p class="small soft mb-0">Mountaineering information, history, records and safety guidance.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#types">Types and Styles</a>
+          <a href="#hazards">Hazards</a>
+          <a href="#records">Records</a>
+          <a href="#stories">Success Stories</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="small mb-1">Always climb with proper training and qualified guides.</p>
+        <p class="small mb-0">&copy; 2026 Alpine Ascents. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="topBtn" class="btn btn-sunset" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <div class="ticker" aria-label="Date, time and location ticker">
+    <div class="ticker-track"><span class="ticker-item"></span><span class="ticker-item"></span></div>
+    <div class="ticker-controls">
+      <button id="pauseBtn" class="btn btn-sm btn-ghost" aria-pressed="false" aria-label="Pause ticker"><i
+          class="fa-solid fa-pause"></i></button>
+      <button id="tickerLocBtn" class="btn btn-sm btn-sunset">Share location</button>
+    </div>
+  </div>
+
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lb-btn lb-close" aria-label="Close">&times;</button>
+    <button class="lb-btn lb-prev" aria-label="Previous image">&#8249;</button>
+    <figure><img id="lbImg" alt="">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lb-btn lb-next" aria-label="Next image">&#8250;</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/effects.js"></script>
+</body>
+
+</html>
